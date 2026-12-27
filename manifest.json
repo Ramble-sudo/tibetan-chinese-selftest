@@ -1,0 +1,17 @@
+{
+  "name": "藏汉逐句自测 · བོད་རྒྱ་ཚིག་གཅིག་རེར་རང་བརྟག",
+  "short_name": "藏汉自测",
+  "description": "藏汉逐句对照自测：先显藏文，点击揭晓汉译，含词语注释、三档自评与错句重练，完全离线可用。",
+  "lang": "zh-CN",
+  "start_url": "藏汉逐句自测.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#0f6e56",
+  "orientation": "any",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

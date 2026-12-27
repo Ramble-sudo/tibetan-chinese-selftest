@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#0f6e56"/>
+  <rect x="26" y="26" width="460" height="460" rx="78" fill="none" stroke="#ffffff" stroke-opacity="0.24" stroke-width="4"/>
+  <text x="256" y="240" text-anchor="middle" font-family="Monlam Sans Serif, Jomolhari, Himalaya, Noto Sans Tibetan, serif" font-size="152" fill="#ffffff">བོད</text>
+  <text x="256" y="404" text-anchor="middle" font-family="Noto Sans CJK SC, WenQuanYi Micro Hei, sans-serif" font-size="50" font-weight="600" fill="#e1f5ee" letter-spacing="4">藏汉自测</text>
+</svg>
