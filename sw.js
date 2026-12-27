@@ -1,6 +1,7 @@
 /* 藏汉逐句自测 · 离线缓存 Service Worker */
-var CACHE = 'ls-selftest-v5-mobile';
+var CACHE = 'ls-selftest-v6-ghpages';
 var ASSETS = [
+  'index.html',
   '藏汉逐句自测.html',
   'audio/index.json',
   '安装与离线使用说明.html',
